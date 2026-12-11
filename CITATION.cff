@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Large language models in agriculture: a bibliometric analysis of research trends, 2023–2026 (code and data)"
+authors:
+  - family-names: Toktassyn
+    given-names: Olzhas
+    orcid: "https://orcid.org/0009-0004-7226-650X"
+    affiliation: Satbayev University
+  - family-names: Sagyndyk
+    given-names: Nurzhan
+    orcid: "https://orcid.org/0009-0008-4697-8844"
+    affiliation: Satbayev University
+license: MIT
+preferred-citation:
+  type: article
+  title: "Large language models in agriculture: a bibliometric analysis of research trends, 2023–2026"
+  authors:
+    - family-names: Toktassyn
+      given-names: Olzhas
+    - family-names: Sagyndyk
+      given-names: Nurzhan
+  journal: "Academic Scientific Journal of Computer Science"
+  year: 2026
+  issue: "4(360)"
+  start: 394
+  end: 412
+  doi: "10.32014/2026.2518-1726.494"
