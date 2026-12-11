@@ -1,0 +1,598 @@
+{
+ "n": 431,
+ "years": {
+  "2023": 7,
+  "2024": 47,
+  "2025": 181,
+  "2026": 196
+ },
+ "doctype_by_year": {
+  "Article": {
+   "2023": 4,
+   "2024": 19,
+   "2025": 70,
+   "2026": 112
+  },
+  "Conference paper": {
+   "2023": 3,
+   "2024": 24,
+   "2025": 84,
+   "2026": 58
+  },
+  "Review": {
+   "2023": 0,
+   "2024": 4,
+   "2025": 27,
+   "2026": 26
+  }
+ },
+ "cites_total": 3533,
+ "cites_mean": 8.2,
+ "cites_median": 1.0,
+ "uncited_share": 0.411,
+ "top10_cite_share": 0.363,
+ "h_index": 30,
+ "cites_mean_by_year": {
+  "2023": 52.0,
+  "2024": 19.2,
+  "2025": 11.3,
+  "2026": 1.1
+ },
+ "n_sources": 254,
+ "single_paper_sources": 204,
+ "top5_sources_share": 0.193,
+ "top_sources": {
+  "Computers and Electronics in Agriculture": 34,
+  "Smart Agricultural Technology": 19,
+  "Scientific Reports": 11,
+  "Artificial Intelligence in Agriculture": 10,
+  "Agriculture (Switzerland)": 9,
+  "Communications in Computer and Information Science": 9,
+  "Lecture Notes in Networks and Systems": 8,
+  "Lecture Notes in Computer Science": 8,
+  "Frontiers in Plant Science": 7,
+  "Applied Sciences (Switzerland)": 7,
+  "AgriEngineering": 5,
+  "IEEE Access": 5
+ },
+ "top_cited": [
+  {
+   "Authors": "Upadhyay A.; Chandel N.S.; Singh K.P.; Chakraborty S.K.; Nandede B.M.; Kumar M.; Subeesh A.; Upendar K.; Salem A.; Elbeltagi A.",
+   "Year": 2025,
+   "Title": "Deep learning and computer vision in plant disease detection: a comprehensive review of techniques, models, and trends in precision agriculture",
+   "Source title": "Artificial Intelligence Review",
+   "Cited by": 505,
+   "DOI": "10.1007/s10462-024-11100-x"
+  },
+  {
+   "Authors": "Tzachor A.; Devare M.; Richards C.; Pypers P.; Ghosh A.; Koo J.; Johal S.; King B.",
+   "Year": 2023,
+   "Title": "Large language models and agricultural extension services",
+   "Source title": "Nature Food",
+   "Cited by": 131,
+   "DOI": "10.1038/s43016-023-00867-x"
+  },
+  {
+   "Authors": "Zhao B.; Jin W.; Del Ser J.; Yang G.",
+   "Year": 2023,
+   "Title": "ChatAgri: Exploring potentials of ChatGPT on cross-linguistic agricultural text classification",
+   "Source title": "Neurocomputing",
+   "Cited by": 130,
+   "DOI": "10.1016/j.neucom.2023.126708"
+  },
+  {
+   "Authors": "Li J.; Xu M.; Xiang L.; Chen D.; Zhuang W.; Yin X.; Li Z.",
+   "Year": 2024,
+   "Title": "Foundation models in smart agriculture: Basics, opportunities, and challenges",
+   "Source title": "Computers and Electronics in Agriculture",
+   "Cited by": 107,
+   "DOI": "10.1016/j.compag.2024.109032"
+  },
+  {
+   "Authors": "Kuska M.T.; Wahabzada M.; Paulus S.",
+   "Year": 2024,
+   "Title": "AI for crop production – Where can large language models (LLMs) provide substantial value?",
+   "Source title": "Computers and Electronics in Agriculture",
+   "Cited by": 87,
+   "DOI": "10.1016/j.compag.2024.108924"
+  },
+  {
+   "Authors": "Qing J.; Deng X.; Lan Y.; Li Z.",
+   "Year": 2023,
+   "Title": "GPT-aided diagnosis on agricultural image based on a new light YOLOPC",
+   "Source title": "Computers and Electronics in Agriculture",
+   "Cited by": 75,
+   "DOI": "10.1016/j.compag.2023.108168"
+  },
+  {
+   "Authors": "Pal O.K.; Shovon M.D.S.H.; Mridha M.F.; Shin J.",
+   "Year": 2024,
+   "Title": "In-depth review of AI-enabled unmanned aerial vehicles: trends, vision, and challenges",
+   "Source title": "Discover Artificial Intelligence",
+   "Cited by": 70,
+   "DOI": "10.1007/s44163-024-00209-1"
+  },
+  {
+   "Authors": "Sapkota R.; Meng Z.; Karkee M.",
+   "Year": 2024,
+   "Title": "Synthetic meets authentic: Leveraging LLM generated datasets for YOLO11 and YOLOv10-based apple detection through machine vision sensors",
+   "Source title": "Smart Agricultural Technology",
+   "Cited by": 63,
+   "DOI": "10.1016/j.atech.2024.100614"
+  },
+  {
+   "Authors": "Wu H.; Du Z.; Zhong D.; Wang Y.; Tao C.",
+   "Year": 2025,
+   "Title": "FSVLM: A Vision-Language Model for Remote Sensing Farmland Segmentation",
+   "Source title": "IEEE Transactions on Geoscience and Remote Sensing",
+   "Cited by": 58,
+   "DOI": "10.1109/TGRS.2025.3532960"
+  },
+  {
+   "Authors": "Shahriar S.; Corradini M.G.; Sharif S.; Moussa M.; Dara R.",
+   "Year": 2025,
+   "Title": "The role of generative artificial intelligence in digital agri-food",
+   "Source title": "Journal of Agriculture and Food Research",
+   "Cited by": 55,
+   "DOI": "10.1016/j.jafr.2025.101787"
+  }
+ ],
+ "n_countries": 74,
+ "top_countries": {
+  "China": 153,
+  "United States": 71,
+  "India": 59,
+  "United Kingdom": 27,
+  "Italy": 24,
+  "Japan": 14,
+  "South Korea": 13,
+  "United Arab Emirates": 12,
+  "Germany": 12,
+  "Russia": 10,
+  "Brazil": 10,
+  "Australia": 10,
+  "Canada": 9,
+  "Morocco": 8,
+  "France": 8
+ },
+ "intl_collab_share": 0.213,
+ "central_asia": {
+  "Kazakhstan": 0,
+  "Uzbekistan": 0,
+  "Kyrgyzstan": 0,
+  "Tajikistan": 1,
+  "Turkmenistan": 0
+ },
+ "central_asia_papers": [
+  {
+   "Title": "Application note: Autonomous operation mode identification of agricultural machinery with large language models",
+   "Year": 2025,
+   "countries": [
+    "China",
+    "South Korea",
+    "Tajikistan"
+   ]
+  }
+ ],
+ "top_country_pairs": {
+  "China - United Kingdom": 12,
+  "China - United States": 9,
+  "United Kingdom - United States": 6,
+  "China - Russia": 6,
+  "Australia - China": 5,
+  "Italy - United States": 4,
+  "China - Italy": 4,
+  "Italy - Russia": 4,
+  "India - United States": 4,
+  "Italy - United Kingdom": 3
+ },
+ "themes_share_by_year": {
+  "2023": {
+   "Text LLM: QA / advisory / chatbots": 0.143,
+   "RAG / knowledge graphs": 0.0,
+   "VLM / multimodal perception": 0.0,
+   "LLM agents / tool use": 0.0,
+   "UAV / remote sensing": 0.0,
+   "Plant disease / pest diagnosis": 0.143,
+   "Benchmarks / evaluation": 0.0,
+   "Edge / small / local models": 0.143,
+   "Fine-tuning / domain LLMs": 0.286,
+   "Hallucination / uncertainty / trust": 0.0,
+   "UAV / drones only": 0.0
+  },
+  "2024": {
+   "Text LLM: QA / advisory / chatbots": 0.372,
+   "RAG / knowledge graphs": 0.302,
+   "VLM / multimodal perception": 0.116,
+   "LLM agents / tool use": 0.047,
+   "UAV / remote sensing": 0.07,
+   "Plant disease / pest diagnosis": 0.163,
+   "Benchmarks / evaluation": 0.093,
+   "Edge / small / local models": 0.07,
+   "Fine-tuning / domain LLMs": 0.372,
+   "Hallucination / uncertainty / trust": 0.07,
+   "UAV / drones only": 0.0
+  },
+  "2025": {
+   "Text LLM: QA / advisory / chatbots": 0.255,
+   "RAG / knowledge graphs": 0.291,
+   "VLM / multimodal perception": 0.319,
+   "LLM agents / tool use": 0.099,
+   "UAV / remote sensing": 0.071,
+   "Plant disease / pest diagnosis": 0.227,
+   "Benchmarks / evaluation": 0.064,
+   "Edge / small / local models": 0.099,
+   "Fine-tuning / domain LLMs": 0.383,
+   "Hallucination / uncertainty / trust": 0.135,
+   "UAV / drones only": 0.028
+  },
+  "2026": {
+   "Text LLM: QA / advisory / chatbots": 0.273,
+   "RAG / knowledge graphs": 0.273,
+   "VLM / multimodal perception": 0.317,
+   "LLM agents / tool use": 0.124,
+   "UAV / remote sensing": 0.093,
+   "Plant disease / pest diagnosis": 0.236,
+   "Benchmarks / evaluation": 0.087,
+   "Edge / small / local models": 0.193,
+   "Fine-tuning / domain LLMs": 0.373,
+   "Hallucination / uncertainty / trust": 0.236,
+   "UAV / drones only": 0.043
+  },
+  "n_all": {
+   "Text LLM: QA / advisory / chatbots": 97,
+   "RAG / knowledge graphs": 98,
+   "VLM / multimodal perception": 101,
+   "LLM agents / tool use": 36,
+   "UAV / remote sensing": 28,
+   "Plant disease / pest diagnosis": 78,
+   "Benchmarks / evaluation": 27,
+   "Edge / small / local models": 49,
+   "Fine-tuning / domain LLMs": 132,
+   "Hallucination / uncertainty / trust": 60,
+   "UAV / drones only": 11
+  }
+ },
+ "years_core": {
+  "2023": 7,
+  "2024": 43,
+  "2025": 141,
+  "2026": 161
+ },
+ "theme_sensitivity": {
+  "core_S2": {
+   "n": 352,
+   "years": {
+    "2023": 7,
+    "2024": 43,
+    "2025": 141,
+    "2026": 161
+   },
+   "shares": {
+    "2023": {
+     "Text LLM: QA / advisory / chatbots": 0.143,
+     "RAG / knowledge graphs": 0.0,
+     "VLM / multimodal perception": 0.0,
+     "LLM agents / tool use": 0.0,
+     "UAV / remote sensing": 0.0,
+     "Plant disease / pest diagnosis": 0.143,
+     "Benchmarks / evaluation": 0.0,
+     "Edge / small / local models": 0.143,
+     "Fine-tuning / domain LLMs": 0.286,
+     "Hallucination / uncertainty / trust": 0.0,
+     "UAV / drones only": 0.0
+    },
+    "2024": {
+     "Text LLM: QA / advisory / chatbots": 0.372,
+     "RAG / knowledge graphs": 0.302,
+     "VLM / multimodal perception": 0.116,
+     "LLM agents / tool use": 0.047,
+     "UAV / remote sensing": 0.07,
+     "Plant disease / pest diagnosis": 0.163,
+     "Benchmarks / evaluation": 0.093,
+     "Edge / small / local models": 0.07,
+     "Fine-tuning / domain LLMs": 0.372,
+     "Hallucination / uncertainty / trust": 0.07,
+     "UAV / drones only": 0.0
+    },
+    "2025": {
+     "Text LLM: QA / advisory / chatbots": 0.255,
+     "RAG / knowledge graphs": 0.291,
+     "VLM / multimodal perception": 0.319,
+     "LLM agents / tool use": 0.099,
+     "UAV / remote sensing": 0.071,
+     "Plant disease / pest diagnosis": 0.227,
+     "Benchmarks / evaluation": 0.064,
+     "Edge / small / local models": 0.099,
+     "Fine-tuning / domain LLMs": 0.383,
+     "Hallucination / uncertainty / trust": 0.135,
+     "UAV / drones only": 0.028
+    },
+    "2026": {
+     "Text LLM: QA / advisory / chatbots": 0.273,
+     "RAG / knowledge graphs": 0.273,
+     "VLM / multimodal perception": 0.317,
+     "LLM agents / tool use": 0.124,
+     "UAV / remote sensing": 0.093,
+     "Plant disease / pest diagnosis": 0.236,
+     "Benchmarks / evaluation": 0.087,
+     "Edge / small / local models": 0.193,
+     "Fine-tuning / domain LLMs": 0.373,
+     "Hallucination / uncertainty / trust": 0.236,
+     "UAV / drones only": 0.043
+    },
+    "n_all": {
+     "Text LLM: QA / advisory / chatbots": 97,
+     "RAG / knowledge graphs": 98,
+     "VLM / multimodal perception": 101,
+     "LLM agents / tool use": 36,
+     "UAV / remote sensing": 28,
+     "Plant disease / pest diagnosis": 78,
+     "Benchmarks / evaluation": 27,
+     "Edge / small / local models": 49,
+     "Fine-tuning / domain LLMs": 132,
+     "Hallucination / uncertainty / trust": 60,
+     "UAV / drones only": 11
+    }
+   }
+  },
+  "excl_S3_only": {
+   "n": 409,
+   "years": {
+    "2023": 7,
+    "2024": 47,
+    "2025": 168,
+    "2026": 187
+   },
+   "shares": {
+    "2023": {
+     "Text LLM: QA / advisory / chatbots": 0.143,
+     "RAG / knowledge graphs": 0.0,
+     "VLM / multimodal perception": 0.0,
+     "LLM agents / tool use": 0.0,
+     "UAV / remote sensing": 0.0,
+     "Plant disease / pest diagnosis": 0.143,
+     "Benchmarks / evaluation": 0.0,
+     "Edge / small / local models": 0.143,
+     "Fine-tuning / domain LLMs": 0.286,
+     "Hallucination / uncertainty / trust": 0.0,
+     "UAV / drones only": 0.0
+    },
+    "2024": {
+     "Text LLM: QA / advisory / chatbots": 0.34,
+     "RAG / knowledge graphs": 0.298,
+     "VLM / multimodal perception": 0.128,
+     "LLM agents / tool use": 0.043,
+     "UAV / remote sensing": 0.085,
+     "Plant disease / pest diagnosis": 0.149,
+     "Benchmarks / evaluation": 0.085,
+     "Edge / small / local models": 0.085,
+     "Fine-tuning / domain LLMs": 0.362,
+     "Hallucination / uncertainty / trust": 0.064,
+     "UAV / drones only": 0.021
+    },
+    "2025": {
+     "Text LLM: QA / advisory / chatbots": 0.244,
+     "RAG / knowledge graphs": 0.262,
+     "VLM / multimodal perception": 0.298,
+     "LLM agents / tool use": 0.095,
+     "UAV / remote sensing": 0.077,
+     "Plant disease / pest diagnosis": 0.208,
+     "Benchmarks / evaluation": 0.054,
+     "Edge / small / local models": 0.101,
+     "Fine-tuning / domain LLMs": 0.345,
+     "Hallucination / uncertainty / trust": 0.131,
+     "UAV / drones only": 0.036
+    },
+    "2026": {
+     "Text LLM: QA / advisory / chatbots": 0.273,
+     "RAG / knowledge graphs": 0.262,
+     "VLM / multimodal perception": 0.342,
+     "LLM agents / tool use": 0.123,
+     "UAV / remote sensing": 0.123,
+     "Plant disease / pest diagnosis": 0.219,
+     "Benchmarks / evaluation": 0.08,
+     "Edge / small / local models": 0.193,
+     "Fine-tuning / domain LLMs": 0.348,
+     "Hallucination / uncertainty / trust": 0.241,
+     "UAV / drones only": 0.053
+    },
+    "n_all": {
+     "Text LLM: QA / advisory / chatbots": 109,
+     "RAG / knowledge graphs": 107,
+     "VLM / multimodal perception": 120,
+     "LLM agents / tool use": 41,
+     "UAV / remote sensing": 40,
+     "Plant disease / pest diagnosis": 84,
+     "Benchmarks / evaluation": 28,
+     "Edge / small / local models": 58,
+     "Fine-tuning / domain LLMs": 142,
+     "Hallucination / uncertainty / trust": 70,
+     "UAV / drones only": 17
+    }
+   }
+  },
+  "full": {
+   "n": 431,
+   "years": {
+    "2023": 7,
+    "2024": 47,
+    "2025": 181,
+    "2026": 196
+   },
+   "shares": {
+    "2023": {
+     "Text LLM: QA / advisory / chatbots": 0.143,
+     "RAG / knowledge graphs": 0.0,
+     "VLM / multimodal perception": 0.0,
+     "LLM agents / tool use": 0.0,
+     "UAV / remote sensing": 0.0,
+     "Plant disease / pest diagnosis": 0.143,
+     "Benchmarks / evaluation": 0.0,
+     "Edge / small / local models": 0.143,
+     "Fine-tuning / domain LLMs": 0.286,
+     "Hallucination / uncertainty / trust": 0.0,
+     "UAV / drones only": 0.0
+    },
+    "2024": {
+     "Text LLM: QA / advisory / chatbots": 0.34,
+     "RAG / knowledge graphs": 0.298,
+     "VLM / multimodal perception": 0.128,
+     "LLM agents / tool use": 0.043,
+     "UAV / remote sensing": 0.085,
+     "Plant disease / pest diagnosis": 0.149,
+     "Benchmarks / evaluation": 0.085,
+     "Edge / small / local models": 0.085,
+     "Fine-tuning / domain LLMs": 0.362,
+     "Hallucination / uncertainty / trust": 0.064,
+     "UAV / drones only": 0.021
+    },
+    "2025": {
+     "Text LLM: QA / advisory / chatbots": 0.243,
+     "RAG / knowledge graphs": 0.254,
+     "VLM / multimodal perception": 0.315,
+     "LLM agents / tool use": 0.099,
+     "UAV / remote sensing": 0.133,
+     "Plant disease / pest diagnosis": 0.21,
+     "Benchmarks / evaluation": 0.061,
+     "Edge / small / local models": 0.105,
+     "Fine-tuning / domain LLMs": 0.331,
+     "Hallucination / uncertainty / trust": 0.127,
+     "UAV / drones only": 0.05
+    },
+    "2026": {
+     "Text LLM: QA / advisory / chatbots": 0.26,
+     "RAG / knowledge graphs": 0.25,
+     "VLM / multimodal perception": 0.362,
+     "LLM agents / tool use": 0.117,
+     "UAV / remote sensing": 0.158,
+     "Plant disease / pest diagnosis": 0.209,
+     "Benchmarks / evaluation": 0.077,
+     "Edge / small / local models": 0.194,
+     "Fine-tuning / domain LLMs": 0.347,
+     "Hallucination / uncertainty / trust": 0.23,
+     "UAV / drones only": 0.066
+    },
+    "n_all": {
+     "Text LLM: QA / advisory / chatbots": 112,
+     "RAG / knowledge graphs": 109,
+     "VLM / multimodal perception": 134,
+     "LLM agents / tool use": 43,
+     "UAV / remote sensing": 59,
+     "Plant disease / pest diagnosis": 87,
+     "Benchmarks / evaluation": 30,
+     "Edge / small / local models": 62,
+     "Fine-tuning / domain LLMs": 147,
+     "Hallucination / uncertainty / trust": 71,
+     "UAV / drones only": 23
+    }
+   }
+  }
+ },
+ "theme_tests_core_2024_vs_2026": {
+  "Text LLM: QA / advisory / chatbots": {
+   "2024": "16/43",
+   "2026": "44/161",
+   "p": 0.258
+  },
+  "RAG / knowledge graphs": {
+   "2024": "13/43",
+   "2026": "44/161",
+   "p": 0.7054
+  },
+  "VLM / multimodal perception": {
+   "2024": "5/43",
+   "2026": "51/161",
+   "p": 0.0115
+  },
+  "LLM agents / tool use": {
+   "2024": "2/43",
+   "2026": "20/161",
+   "p": 0.1757
+  },
+  "UAV / remote sensing": {
+   "2024": "3/43",
+   "2026": "15/161",
+   "p": 0.7697
+  },
+  "Plant disease / pest diagnosis": {
+   "2024": "7/43",
+   "2026": "38/161",
+   "p": 0.4081
+  },
+  "Benchmarks / evaluation": {
+   "2024": "4/43",
+   "2026": "14/161",
+   "p": 1.0
+  },
+  "Edge / small / local models": {
+   "2024": "3/43",
+   "2026": "31/161",
+   "p": 0.0654
+  },
+  "Fine-tuning / domain LLMs": {
+   "2024": "16/43",
+   "2026": "60/161",
+   "p": 1.0
+  },
+  "Hallucination / uncertainty / trust": {
+   "2024": "3/43",
+   "2026": "38/161",
+   "p": 0.0173
+  },
+  "UAV / drones only": {
+   "2024": "0/43",
+   "2026": "7/161",
+   "p": 0.3491
+  }
+ },
+ "searches_overlap": {
+  "S2": 326,
+  "S1": 50,
+  "S2+S3": 26,
+  "S3": 22,
+  "S1+S3": 7
+ },
+ "core_uav_rs_papers": 28,
+ "core_uav_only_papers": 11,
+ "uav_rs_papers": 59,
+ "uav_only_papers": 23,
+ "uav_and_advisory_or_agent": 12,
+ "uav_and_uncertainty": 11,
+ "uav_and_advisory_and_uncertainty": 3,
+ "n_unique_keywords": 1251,
+ "papers_with_author_kw": 407,
+ "top_keywords": {
+  "large language model": 233,
+  "retrieval-augmented generation": 58,
+  "vision-language model": 47,
+  "artificial intelligence": 43,
+  "precision agriculture": 39,
+  "deep learning": 37,
+  "generative ai": 33,
+  "smart agriculture": 32,
+  "agriculture": 29,
+  "chatgpt": 26,
+  "natural language processing": 18,
+  "knowledge graph": 17,
+  "machine learning": 17,
+  "computer vision": 16,
+  "internet of things": 15,
+  "remote sensing": 13,
+  "multimodal learning": 11,
+  "prompt engineering": 11,
+  "precision livestock farming": 10,
+  "multimodal large language model": 10,
+  "foundation model": 9,
+  "zero-shot learning": 9,
+  "smart farming": 8,
+  "digital agriculture": 8,
+  "few-shot learning": 8,
+  "domain adaptation": 8,
+  "yolo": 7,
+  "ai agent": 6,
+  "plant disease detection": 6,
+  "agentic ai": 5
+ },
+ "uav_author_keyword": 2
+}

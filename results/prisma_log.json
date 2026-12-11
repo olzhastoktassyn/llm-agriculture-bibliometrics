@@ -1,0 +1,23 @@
+{
+ "retrieved": {
+  "S1": 180,
+  "S2": 514,
+  "S3": 233
+ },
+ "total": 927,
+ "after_dedup": 841,
+ "duplicates": 86,
+ "excluded": {
+  "proceedings front matter": 64,
+  "other document types": 10,
+  "outside 2023-2026": 17,
+  "no model term in title or author keywords": 123,
+  "no agricultural term": 1,
+  "off-topic noise (wind energy, image cropping)": 25
+ },
+ "eligible_after_rules": 601,
+ "manual_check": 227,
+ "manual_excluded_example_domain": 169,
+ "excluded_false_positive": 1,
+ "final_corpus": 431
+}

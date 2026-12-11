@@ -1,0 +1,53 @@
+label	replace by
+large language models	large language model
+llm	large language model
+llms	large language model
+large language model (llm)	large language model
+large language models (llms)	large language model
+large language models (llm)	large language model
+large language model (llms)	large language model
+vision language model	vision-language model
+vision-language models	vision-language model
+vision language models	vision-language model
+vlm	vision-language model
+vlms	vision-language model
+vision-language models (vlms)	vision-language model
+visual language model	vision-language model
+multimodal large language models	multimodal large language model
+mllm	multimodal large language model
+mllms	multimodal large language model
+multimodal large language model (mllm)	multimodal large language model
+multimodal llm	multimodal large language model
+multimodal llms	multimodal large language model
+multimodal large language models (mllms)	multimodal large language model
+retrieval augmented generation	retrieval-augmented generation
+rag	retrieval-augmented generation
+retrieval-augmented generation (rag)	retrieval-augmented generation
+retrieval augmented generation (rag)	retrieval-augmented generation
+chat-gpt	chatgpt
+generative artificial intelligence	generative ai
+genai	generative ai
+generative ai (genai)	generative ai
+foundation models	foundation model
+ai	artificial intelligence
+artificial intelligence (ai)	artificial intelligence
+unmanned aerial vehicle	uav
+unmanned aerial vehicles	uav
+uavs	uav
+drone	uav
+drones	uav
+unmanned aerial vehicle (uav)	uav
+unmanned aerial vehicles (uavs)	uav
+knowledge graphs	knowledge graph
+plant diseases	plant disease
+crop diseases	crop disease
+agents	ai agent
+ai agents	ai agent
+llm agents	ai agent
+nlp	natural language processing
+natural language processing (nlp)	natural language processing
+iot	internet of things
+internet of things (iot)	internet of things
+transformers	transformer
+multimodal	multimodal learning
+zero-shot	zero-shot learning

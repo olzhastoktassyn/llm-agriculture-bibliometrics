@@ -1,0 +1,150 @@
+{
+ "clusters": [
+  [
+   {
+    "keyword": "retrieval-augmented generation",
+    "n": 58,
+    "mean_year": 2025.28
+   },
+   {
+    "keyword": "chatgpt",
+    "n": 26,
+    "mean_year": 2024.81
+   },
+   {
+    "keyword": "natural language processing",
+    "n": 18,
+    "mean_year": 2024.78
+   },
+   {
+    "keyword": "knowledge graph",
+    "n": 17,
+    "mean_year": 2025.29
+   },
+   {
+    "keyword": "prompt engineering",
+    "n": 11,
+    "mean_year": 2025.36
+   },
+   {
+    "keyword": "zero-shot learning",
+    "n": 9,
+    "mean_year": 2025.67
+   },
+   {
+    "keyword": "digital agriculture",
+    "n": 8,
+    "mean_year": 2025.5
+   },
+   {
+    "keyword": "domain adaptation",
+    "n": 8,
+    "mean_year": 2026.0
+   },
+   {
+    "keyword": "smart farming",
+    "n": 8,
+    "mean_year": 2025.62
+   }
+  ],
+  [
+   {
+    "keyword": "precision agriculture",
+    "n": 39,
+    "mean_year": 2025.62
+   },
+   {
+    "keyword": "deep learning",
+    "n": 37,
+    "mean_year": 2025.22
+   },
+   {
+    "keyword": "generative ai",
+    "n": 33,
+    "mean_year": 2025.15
+   },
+   {
+    "keyword": "machine learning",
+    "n": 17,
+    "mean_year": 2025.12
+   },
+   {
+    "keyword": "computer vision",
+    "n": 16,
+    "mean_year": 2025.5
+   },
+   {
+    "keyword": "yolo",
+    "n": 7,
+    "mean_year": 2025.0
+   }
+  ],
+  [
+   {
+    "keyword": "vision-language model",
+    "n": 47,
+    "mean_year": 2025.55
+   },
+   {
+    "keyword": "remote sensing",
+    "n": 13,
+    "mean_year": 2025.46
+   },
+   {
+    "keyword": "multimodal large language model",
+    "n": 10,
+    "mean_year": 2025.5
+   },
+   {
+    "keyword": "precision livestock farming",
+    "n": 10,
+    "mean_year": 2025.7
+   },
+   {
+    "keyword": "few-shot learning",
+    "n": 8,
+    "mean_year": 2025.5
+   },
+   {
+    "keyword": "ai agent",
+    "n": 6,
+    "mean_year": 2025.33
+   }
+  ],
+  [
+   {
+    "keyword": "smart agriculture",
+    "n": 32,
+    "mean_year": 2025.38
+   },
+   {
+    "keyword": "internet of things",
+    "n": 15,
+    "mean_year": 2025.53
+   },
+   {
+    "keyword": "multimodal learning",
+    "n": 11,
+    "mean_year": 2025.36
+   },
+   {
+    "keyword": "foundation model",
+    "n": 9,
+    "mean_year": 2025.33
+   },
+   {
+    "keyword": "plant disease detection",
+    "n": 6,
+    "mean_year": 2025.17
+   }
+  ]
+ ],
+ "nodes": 26,
+ "edges": 124,
+ "min_occurrences": 6,
+ "excluded_generic": [
+  "agriculture",
+  "artificial intelligence",
+  "large language model"
+ ]
+}
