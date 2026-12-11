@@ -1,0 +1,22 @@
+# --- Scopus data: licensed, do NOT publish (see data/raw/README.md) ---
+data/raw/*.csv
+!data/raw/README.md
+data/processed/
+
+# --- Manuscript sources (the published article is available via its DOI) ---
+manuscript/
+*.docx
+*.pdf
+
+# --- Local / system files ---
+~$*
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Previous working layout (local backup) ---
+_old_layout/
+data/supplementary/
